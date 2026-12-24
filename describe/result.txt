@@ -1,0 +1,4 @@
+        Arithmancy   Astronomy   Herbology   Defense Against the Dark Arts   Divination   Muggle Studies   Ancient Runes   History of Magic   Transfiguration   Potions   Care of Magical Creatures   Charms   Flying
+count    1600          1566          1568          1567          1569          1561          1565          1565          1557          1566          1570          1560          1600          1600
+
+mean     799.5         49634.57024265645         39.797130890164766         1.1410195296768058         -0.38786349744178583         3.1539096732863516         -224.5899148634645         495.747970059158         2.9630946151165927         1030.0969463871313         5.9503729927800775         -0.0534271367004963         -243.3744090125         21.958012499999985
