@@ -1,0 +1,1 @@
+demain je dois refaire min et max pour en amont retirer les nan

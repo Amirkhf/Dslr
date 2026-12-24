@@ -24,4 +24,5 @@ def load_file(file: str) -> pd.DataFrame:
 
 def clean_data_frame(df: pd.DataFrame) -> pd.DataFrame:
     df = df.select_dtypes(exclude=["object", "string"])
+    df = df.drop(columns=["Index"])
     return (df)
