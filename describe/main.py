@@ -4,6 +4,7 @@ import describe
 
 
 def main(args: list[str]) -> None:
+    """Vérifie les arguments, charge le fichier et lance describe."""
     if len(args) != 2:
         utils.error("nombre d'arguments incorrect")
     file = args[1]
