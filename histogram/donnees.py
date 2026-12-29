@@ -1,17 +1,4 @@
-import utils
 import pandas as pd
-
-
-def load_file(file: str) -> pd.DataFrame:
-    """Charge un fichier CSV dans un DataFrame.
-    Quitte le programme si le fichier est illisible.
-    """
-    try:
-        df = pd.read_csv(file)
-    except (FileNotFoundError, PermissionError,
-            IsADirectoryError, UnicodeDecodeError):
-        utils.error("error lors de l'ouverture du fichier")
-    return (df)
 
 
 def clean_file(df: pd.DataFrame) -> None:

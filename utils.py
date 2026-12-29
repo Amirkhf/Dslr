@@ -17,17 +17,17 @@ def load_file(file: str) -> pd.DataFrame:
     except (FileNotFoundError, PermissionError,
             IsADirectoryError, UnicodeDecodeError):
         error("error lors de l'ouverture du fichier")
-    return (df)
+    return df
 
 
 def clean_data_frame(df: pd.DataFrame) -> pd.DataFrame:
     """Garde uniquement les colonnes numériques, sans la colonne Index."""
     df = df.select_dtypes(exclude=["object", "string"])
     df = df.drop(columns=["Index"])
-    return (df)
+    return df
 
 
-def clean_features(df: pd.DataFrame):
+def clean_features(df: pd.DataFrame) -> list:
     """Convertit chaque colonne en liste, sans les valeurs manquantes."""
     list_features = []
     for name, features in df.items():
